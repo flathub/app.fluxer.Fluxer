@@ -79,8 +79,8 @@ modules:
       - type: git
         url: https://github.com/fluxerapp/fluxer.git
         disable-submodules: true
-        tag: fluxer-desktop-stable@2026.1124.64728
-        commit: ec2d6b2bc43a702f213190068027970cbed05a36
+        tag: fluxer-desktop-stable@2026.1129.234430
+        commit: ae54352681e0f3802d9df4565e255377c825aecc
       - type: file
         path: app.fluxer.Fluxer.sh
         # Patch the metadata file to inject the latest verison. Workaround until release tagging is set up upstream.
