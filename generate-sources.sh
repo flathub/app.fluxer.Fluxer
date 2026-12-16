@@ -14,9 +14,8 @@ git clone $SOURCE_URL fluxer
 git -C fluxer checkout "$NEW_COMMIT"
 cd "./fluxer"
 
-pip install pipx
 pip install flatpak-cargo-generator
-pipx install git+https://github.com/flatpak/flatpak-builder-tools.git#subdirectory=node  --force
+pip install "git+https://github.com/flatpak/flatpak-builder-tools.git#subdirectory=node"
 
 flatpak-node-generator pnpm "./pnpm-lock.yaml" -o "pnpm-sources.json" --pnpm-store-version v11
 flatpak-cargo-generator Cargo.lock -o cargo-sources.json
