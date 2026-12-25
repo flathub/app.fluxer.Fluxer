@@ -2147,14 +2147,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/ecdsa/ecdsa-0.17.0.crate",
-        "sha256": "c0681a4fc24c767085329728d8dfba959af91228aa4610cca4f8ce317ba46ae0",
-        "dest": "cargo/vendor/ecdsa-0.17.0"
+        "url": "https://static.crates.io/crates/ecdsa/ecdsa-0.17.1.crate",
+        "sha256": "b31635845eb6b8be1cc614f7362b617641f5cac177e88da15cc759461c832d53",
+        "dest": "cargo/vendor/ecdsa-0.17.1"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"c0681a4fc24c767085329728d8dfba959af91228aa4610cca4f8ce317ba46ae0\", \"files\": {}}",
-        "dest": "cargo/vendor/ecdsa-0.17.0",
+        "contents": "{\"package\": \"b31635845eb6b8be1cc614f7362b617641f5cac177e88da15cc759461c832d53\", \"files\": {}}",
+        "dest": "cargo/vendor/ecdsa-0.17.1",
         "dest-filename": ".cargo-checksum.json"
     },
     {
