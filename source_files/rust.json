@@ -1,8 +1,8 @@
 [
     {
         "type": "archive",
-        "url": "https://static.rust-lang.org/dist/2026-11-27/rustc-1.100.1-aarch64-unknown-linux-gnu.tar.xz",
-        "sha256": "1c195c642704e29d908f784e4df6b3fd90bc792f8ac8a1b222b1dfa36c8f9e40",
+        "url": "https://static.rust-lang.org/dist/2026-12-24/rustc-1.101.0-aarch64-unknown-linux-gnu.tar.xz",
+        "sha256": "accc191a7172350b5e14938f3469e56eabd61be07633546dbd7d8191d226a16a",
         "dest": "rustc",
         "only-arches": [
             "aarch64"
@@ -16,8 +16,8 @@
     },
     {
         "type": "archive",
-        "url": "https://static.rust-lang.org/dist/2026-11-27/rustc-1.100.1-x86_64-unknown-linux-gnu.tar.xz",
-        "sha256": "e8e8f0a79da23a7526aea34f2da59e96ea8f51e4ef5e5a3831f71f41e63a495e",
+        "url": "https://static.rust-lang.org/dist/2026-12-24/rustc-1.101.0-x86_64-unknown-linux-gnu.tar.xz",
+        "sha256": "e4b015cbd2cc8abd44ab79e97f813e9f6053069ef1cb3093829d2f25e1a6baed",
         "dest": "rustc",
         "only-arches": [
             "x86_64"
@@ -38,8 +38,8 @@
     },
     {
         "type": "archive",
-        "url": "https://static.rust-lang.org/dist/2026-11-27/cargo-1.100.1-aarch64-unknown-linux-gnu.tar.xz",
-        "sha256": "c1996df187de68a3b637a211424ad17988c78eed483199067333081f38989ee9",
+        "url": "https://static.rust-lang.org/dist/2026-12-24/cargo-1.101.0-aarch64-unknown-linux-gnu.tar.xz",
+        "sha256": "4fcfeadf7d1bf075a53fc34f2aa9bbecb8e31eb67b94703238b7c74ce6583dd8",
         "dest": "cargo",
         "only-arches": [
             "aarch64"
@@ -53,8 +53,8 @@
     },
     {
         "type": "archive",
-        "url": "https://static.rust-lang.org/dist/2026-11-27/cargo-1.100.1-x86_64-unknown-linux-gnu.tar.xz",
-        "sha256": "f0a81f7ea2e3238e85fadb3b9f5bc03111ed368697a04dd350567f6ed836d638",
+        "url": "https://static.rust-lang.org/dist/2026-12-24/cargo-1.101.0-x86_64-unknown-linux-gnu.tar.xz",
+        "sha256": "3e345d27736d3fd84da125f6d9023c493bceaa3a8a6d5007cb3988a28fbca20e",
         "dest": "cargo",
         "only-arches": [
             "x86_64"
@@ -75,8 +75,8 @@
     },
     {
         "type": "archive",
-        "url": "https://static.rust-lang.org/dist/2026-11-27/rust-std-1.100.1-aarch64-unknown-linux-gnu.tar.xz",
-        "sha256": "0d3133492cb063e54073458f05dc59d7ec05a944f6942f47854b6aef74b6ec26",
+        "url": "https://static.rust-lang.org/dist/2026-12-24/rust-std-1.101.0-aarch64-unknown-linux-gnu.tar.xz",
+        "sha256": "dab6c2ead08407a4c2ab2b28939811caa30d52d5119ef514f38cbef621748926",
         "dest": "rust-std",
         "only-arches": [
             "aarch64"
@@ -90,8 +90,8 @@
     },
     {
         "type": "archive",
-        "url": "https://static.rust-lang.org/dist/2026-11-27/rust-std-1.100.1-x86_64-unknown-linux-gnu.tar.xz",
-        "sha256": "27c6ff8ce7d6a968dc98c74e0c214a92a1e7b61d7c2b027189040bc649a4bdc1",
+        "url": "https://static.rust-lang.org/dist/2026-12-24/rust-std-1.101.0-x86_64-unknown-linux-gnu.tar.xz",
+        "sha256": "6114df92459b012144a6cdefd7779549344a115cb145d55541a51cba7719b3b4",
         "dest": "rust-std",
         "only-arches": [
             "x86_64"
@@ -112,8 +112,8 @@
     },
     {
         "type": "archive",
-        "url": "https://static.rust-lang.org/dist/2026-11-27/rust-std-1.100.1-wasm32-unknown-unknown.tar.xz",
-        "sha256": "8021de8ffd8f11cd1f745fc9ea3cb3f48f6f4de453684aea7fd6e6d75c37a1f1",
+        "url": "https://static.rust-lang.org/dist/2026-12-24/rust-std-1.101.0-wasm32-unknown-unknown.tar.xz",
+        "sha256": "1ab16d107993f17138ce172dcb414fa9d382b05e937e6467847008dff3bf801a",
         "dest": "rust-std-wasm32",
         "x-checker-data": {
             "type": "rust",
